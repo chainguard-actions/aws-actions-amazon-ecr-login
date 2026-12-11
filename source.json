@@ -1,6 +1,16 @@
 {
   "owner": "aws-actions",
   "repo": "amazon-ecr-login",
-  "version": "",
-  "url": "https://github.com/aws-actions/amazon-ecr-login"
+  "version": "v2.2.1",
+  "commit_sha": "4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47",
+  "url": "https://github.com/aws-actions/amazon-ecr-login",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/aws-actions/amazon-ecr-login/v2.2.1/sha256-ffbcbb8ad0d5d5db8b7055dc2cec296697483a51b7f77ed21392319a448d1728.tar.gz",
+    "sha256": "ffbcbb8ad0d5d5db8b7055dc2cec296697483a51b7f77ed21392319a448d1728",
+    "size_bytes": 918544
+  }
 }
